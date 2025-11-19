@@ -23,8 +23,8 @@ Welcome to the Phone_Numbers wiki!
 
 **Output Example**
 
-* * * [
-* * *     ("Wanda's Vocal Coaching", PhoneNumber('2075279691')),
-* * *     ('Bernadette Stanley', PhoneNumber('2268506891')),
-* * *     ('Taste of Mexico Restaurant', PhoneNumber('4189262539'))
-* * * ]
+[
+("Wanda's Vocal Coaching", PhoneNumber('2075279691')),
+('Bernadette Stanley', PhoneNumber('2268506891')),
+('Taste of Mexico Restaurant', PhoneNumber('4189262539'))
+]
