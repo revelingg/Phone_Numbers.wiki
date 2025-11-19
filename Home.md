@@ -4,7 +4,7 @@ Welcome to the Phone_Numbers wiki!
 
 **Running**
 
-   python3 phone_numbers.py sample_phone_numbers.txt
+   python3/python phone_numbers.py sample_phone_numbers.txt
 
 **Input Format**
   <name>\t<phone number>
